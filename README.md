@@ -21,18 +21,18 @@ This repository showcases my projects using **Power BI, Tableau, SQL, and Excel*
 ### 1. Power BI Dashboards
 Interactive dashboards developed using Microsoft Power BI.
 
-| Project | Description | Tools |
-|---|---|---|
-| Sales Analysis | Sales performance and business insights | Power BI |
-| HR Analytics | Employee analytics and workforce insights | Power BI |
+| Project | Description | Link | Tools |
+|---|---|---|---|
+| Sales Analysis | Sales performance and business insights | - | Power BI |
+| HR Analytics | Employee analytics and workforce insights | - | Power BI |
 
 ### 2. Tableau Dashboards
 Interactive visualizations and analytical dashboards developed using Tableau.
 
-| Project | Description | Tools |
-|---|---|---|
-| Sales Dashboard | Sales trends and performance analysis | Tableau |
-| Customer Analysis | Customer behaviour and segmentation | Tableau |
+| Project | Description | Link | Tools |
+|---|---|---|---|
+| Sales Dashboard | Sales trends and performance analysis | https://github.com/ashwin2x07/SuperStore-USA-Sales-Dashboard | Tableau |
+| Customer Analysis | Customer behaviour and segmentation | - | Tableau |
 
 ### 3. SQL Projects
 Database querying, data manipulation, joins, aggregations, and analytical queries using MySQL.
