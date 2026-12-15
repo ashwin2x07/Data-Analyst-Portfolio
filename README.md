@@ -47,7 +47,7 @@ Seeking opportunities as a Data Analyst where I can apply my analytical skills, 
 ## 📬 Connect With Me
 
 - **LinkedIn:** www.linkedin.com/in/ashwin014
-- **GitHub:** Add your GitHub profile
+- **GitHub:** https://github.com/ashwin2x07
 - **Email:** ashwinsankaran2003@gmail.com
 
 ---
